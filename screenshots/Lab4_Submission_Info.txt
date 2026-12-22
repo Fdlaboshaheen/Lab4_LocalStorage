@@ -1,0 +1,17 @@
+Lab 4 - Local Storage with Flutter (Student Management app)
+
+Git repository:
+https://github.com/Fdlaboshaheen/Lab4_LocalStorage
+
+Screenshots (attached):
+1_in_memory_students.png             - Step 7: students added, in memory only
+2_in_memory_after_refresh.png        - Step 7: they are gone after a refresh
+3_local_storage_students.png         - Step 8: students added, with local storage
+4_local_storage_after_refresh.png    - Step 8: they are still there after a refresh
+5_challenge1_swipe_delete.png        - Challenge 1: swiping a student away
+6_challenge2_bad_age.png             - Challenge 2: a SnackBar instead of a crash
+7_challenge3_sort_menu.png           - Challenge 3: the sort menu
+8_challenge3_sorted_after_refresh.png - Challenge 3: the sort order is kept after a refresh
+
+AI assistant note:
+I used an AI assistant (Claude) to build the app and the three challenges from the lab instructions, write the widget tests, and run and screenshot it in Chrome. The lab code needed small changes: the deprecated Material import was replaced with the material_ui package, and the provider's storage was made optional so the in-memory and saved versions share the same code.
